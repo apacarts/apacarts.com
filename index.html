@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APAC ARTS PROMOTION</title>
+<meta name="claude:search" content="音楽事務所APAC ARTS PROMOTIONの公式サイト。所属アーティスト、主催する3つの楽団、公演情報と過去公演の記録、チケット購入の案内を載せた、白地に舞台写真を使った日本語のサイト。">
+<meta name="description" content="APAC ARTS PROMOTIONは、日本とアジア太平洋の芸術文化の輪を広げ、多様なアーティストの可能性を応援する音楽事務所です。">
+<meta property="og:title" content="APAC ARTS PROMOTION">
+<meta property="og:description" content="APAC ARTS PROMOTIONは、日本とアジア太平洋の芸術文化の輪を広げ、多様なアーティストの可能性を応援する音楽事務所です。">
+<meta property="og:image" content="https://apacarts.com/assets/img/toot-2.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">本文へ移動</a>
+<header id="site-header"></header>
+<main id="main">
+
+<section class="hero">
+  <img src="assets/img/toot-2.jpg" alt="ホールの舞台に並ぶオーケストラ" width="1800" height="1200">
+  <div class="hero-text">
+    <h1>日本とアジア太平洋の<br>芸術文化の輪を広げる。</h1>
+    <p>多様なアーティストの可能性を応援する音楽事務所です。</p>
+  </div>
+</section>
+
+<section class="wrap block">
+  <div class="head-row"><h2>これからの公演</h2><a class="more" href="concert.html">公演一覧と過去の記録</a></div>
+  <div id="upcoming" class="concert-list"></div>
+</section>
+
+<section class="wrap block">
+  <h2>楽団</h2>
+  <div class="ens-rows">
+    <a class="ens" href="symphonic-winds-tokyo.html"><img src="assets/img/swt.jpg" alt="" loading="lazy"><div><h3>Symphonic Winds Tokyo</h3><p>シンフォニックウィンズ東京。2012年結成、若手プロ奏者を中心とした吹奏楽団。</p></div></a>
+    <a class="ens" href="tokyo-fanfare-orchestra.html"><img src="assets/img/tfo-1.jpg" alt="" loading="lazy"><div><h3>Tokyo Fanfare Orchestra</h3><p>東京ファンファーレオーケストラ。2014年結成、サクソルン属を主体とした日本では数少ない編成の楽団。</p></div></a>
+    <a class="ens" href="the-orchestra-of-tokyo.html"><img src="assets/img/toot-2.jpg" alt="" loading="lazy"><div><h3>The Orchestra of Tokyo</h3><p>トーキョー ノ オーケストラ。2022年に活動を始めた新進気鋭の演奏家によるオーケストラ。</p></div></a>
+  </div>
+</section>
+
+<section class="wrap block">
+  <div class="head-row"><h2>アーティスト</h2><a class="more" href="artists.html">全員を見る</a></div>
+  <div class="artist-grid" data-artists></div>
+</section>
+
+<section class="ticket-band">
+  <div class="wrap">
+    <h2>チケットはOPEN TICKETで</h2>
+    <p>APAC ARTS PROMOTIONの公演は、LINEから数タップで購入できます。公式LINEの友だちには割引クーポンをご案内しています。</p>
+    <p class="btns"><a class="btn" data-ticket="line" href="#">LINEでチケットを購入</a><a class="btn ghost" data-line-friend href="#">公式LINEを友だちに追加</a></p>
+  </div>
+</section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/concerts.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

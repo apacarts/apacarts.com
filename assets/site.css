@@ -1,0 +1,132 @@
+/* APAC ARTS PROMOTION — 白い紙面、舞台の琥珀色をアクセントに。見出しはロゴに合わせた Josefin Sans。 */
+:root{--ink:#16181d;--sub:#5b616b;--line:#dcdad4;--paper:#fff;--soft:#f5f3ee;--amber:#a86a1c;--curtain:#182534;--w:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{color:var(--amber)}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px 12px;z-index:99}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.narrow{max-width:760px}
+.block{padding-top:72px;padding-bottom:24px}
+.block.first{padding-top:56px}
+h1,h2,h3{font-weight:500;line-height:1.35;margin:0}
+h1{font-family:"Josefin Sans","Zen Kaku Gothic New",sans-serif;font-weight:300;font-size:clamp(2.2rem,5vw,3.4rem);letter-spacing:.02em;margin-bottom:28px}
+h1 span{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:1rem;font-weight:400;color:var(--sub);letter-spacing:.08em;margin-top:6px}
+h2{font-size:1.35rem;padding-bottom:12px;border-bottom:1px solid var(--ink);margin:56px 0 24px}
+.block>h2:first-child,.head-row h2{margin-top:0}
+.head-row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);margin-bottom:24px}
+.head-row h2{border:0;margin:0}
+.more{font-size:.9rem}
+.lead{font-size:1.1rem;line-height:2}
+.sub{color:var(--sub);margin:-20px 0 28px;letter-spacing:.08em}
+.note{color:var(--sub);font-size:.9rem}
+
+/* header */
+#site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.hd{max-width:var(--w);margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:24px}
+.hd .logo img{height:18px;width:auto}
+.hd nav{margin-left:auto;display:flex;align-items:center;gap:22px;font-family:"Josefin Sans",sans-serif;font-size:.95rem;letter-spacing:.04em}
+.hd nav a{text-decoration:none;padding:6px 0}
+.hd nav a[aria-current]{border-bottom:1px solid var(--ink)}
+.hd .sub-menu{position:relative}
+.hd .sub-menu button{font:inherit;letter-spacing:inherit;background:none;border:0;padding:6px 0;cursor:pointer;color:inherit}
+.hd .sub-menu ul{display:none;position:absolute;right:0;top:100%;margin:0;padding:10px 0;list-style:none;background:#fff;border:1px solid var(--line);min-width:240px}
+.hd .sub-menu.open ul{display:block}
+.hd .sub-menu li a{display:block;padding:8px 18px}
+.menu-btn{display:none;margin-left:auto;font:inherit;background:none;border:1px solid var(--ink);padding:6px 14px;cursor:pointer}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:12px 26px;border:1px solid var(--ink);font-weight:500;line-height:1.4}
+.btn:hover{background:var(--amber);border-color:var(--amber);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hd nav .btn{padding:8px 18px;font-family:"Zen Kaku Gothic New",sans-serif;font-size:.88rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+@media (max-width:860px){
+  .menu-btn{display:block}
+  .hd nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:4px;padding:12px 24px 20px}
+  .hd nav.open{display:flex}
+  .hd .sub-menu ul{display:block;position:static;border:0;padding:0 0 0 14px}
+  .hd .sub-menu button{display:none}
+}
+
+/* hero */
+.hero{position:relative;background:#000;color:#fff}
+.hero img{width:100%;height:min(78vh,720px);object-fit:cover;opacity:.82}
+.hero-text{position:absolute;left:0;right:0;bottom:0;max-width:var(--w);margin:0 auto;padding:0 24px 56px}
+.hero h1{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:500;font-size:clamp(1.7rem,4.6vw,3.2rem);line-height:1.5;margin:0 0 12px;text-shadow:0 1px 24px rgba(0,0,0,.6)}
+.hero p{margin:0;font-size:1.05rem;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.ens-hero{background:#000}.ens-hero img{width:100%;max-height:520px;object-fit:cover}
+
+/* concerts */
+.concert{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:28px 0;border-bottom:1px solid var(--line)}
+.concert:first-child{padding-top:0}
+.concert .flyer img{width:100%;border:1px solid var(--line)}
+.concert .date{font-family:"Josefin Sans",sans-serif;font-size:1.5rem;letter-spacing:.03em;line-height:1.2}
+.concert .date small{font-family:"Zen Kaku Gothic New",sans-serif;font-size:.9rem;color:var(--sub);margin-left:10px}
+.concert h3{font-size:1.25rem;margin:8px 0 4px}
+.concert .tag{color:var(--amber);font-weight:500}
+.concert .meta{color:var(--sub);margin:0 0 12px}
+.concert ul{margin:0 0 12px;padding:0;list-style:none}
+.concert li{padding:2px 0}
+.concert li small{display:block;color:var(--sub);font-size:.85rem;line-height:1.5}
+.concert .cast{margin:0 0 12px}
+.concert details summary{cursor:pointer;color:var(--amber)}
+.empty{background:var(--soft);padding:28px 32px}
+.empty p{margin:0 0 8px}
+.archive>h3{font-family:"Josefin Sans",sans-serif;font-weight:300;font-size:2rem;margin:40px 0 8px}
+.archive .concert{grid-template-columns:120px 1fr;gap:24px}
+@media (max-width:640px){.concert,.archive .concert{grid-template-columns:1fr}.concert .flyer{max-width:220px}}
+
+/* ensembles on home */
+.ens-rows{display:grid;gap:0}
+.ens{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;text-decoration:none;padding:24px 0;border-bottom:1px solid var(--line)}
+.ens img{width:100%;aspect-ratio:16/7;object-fit:cover}
+.ens h3{font-family:"Josefin Sans",sans-serif;font-weight:300;font-size:clamp(1.5rem,3vw,2.2rem)}
+.ens p{color:var(--sub);margin:8px 0 0}
+.ens:hover{color:inherit}.ens:hover h3{color:var(--amber)}
+@media (max-width:700px){.ens{grid-template-columns:1fr;gap:14px}}
+
+/* artists */
+.artist-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:28px 20px}
+.artist-grid a{text-decoration:none}
+.artist-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;background:var(--soft)}
+.artist-grid strong{display:block;font-weight:500;margin-top:10px;line-height:1.5}
+.artist-grid small{color:var(--sub)}
+.artist{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:56px;align-items:start}
+.artist figure{margin:0;position:sticky;top:84px}
+.artist .role{color:var(--amber);margin:0 0 4px;font-weight:500}
+.artist .en-bio{margin-top:48px;padding-top:8px;border-top:1px solid var(--line)}
+.artist .back{margin-top:48px}
+@media (max-width:800px){.artist{grid-template-columns:1fr;gap:28px}.artist figure{position:static;max-width:360px}}
+
+/* misc */
+.plain{list-style:none;padding:0;margin:0}.plain li{padding:10px 0;border-bottom:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:9em 1fr;margin:0;border-top:1px solid var(--line)}
+.facts dt,.facts dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--sub)}
+.facts.wide{grid-template-columns:13em 1fr}
+@media (max-width:560px){.facts,.facts.wide{grid-template-columns:1fr}.facts dt{border:0;padding-bottom:0}.facts dd{padding-top:2px}}
+.legal h2{font-size:1.1rem;border:0;margin:40px 0 8px;padding:0}
+.mail{font-family:"Josefin Sans",sans-serif;font-size:clamp(1.5rem,4vw,2.2rem)}
+.roster{columns:4 200px;column-gap:32px}
+.roster div{break-inside:avoid;margin-bottom:22px}
+.roster h3{font-size:.95rem;color:var(--amber);margin-bottom:4px}
+.roster ul{list-style:none;margin:0;padding:0}
+.ticket-band{background:var(--curtain);color:#fff;margin-top:88px;padding:72px 0}
+.ticket-band h2{border:0;font-size:clamp(1.5rem,3.4vw,2.2rem);margin:0 0 8px;padding:0}
+.ticket-band p{max-width:40em}
+.ticket-band .btn{background:#fff;color:var(--curtain);border-color:#fff}
+.ticket-band .btn.ghost{background:transparent;color:#fff}
+.ticket-band .btn:hover{background:var(--amber);border-color:var(--amber);color:#fff}
+
+/* footer */
+#site-footer{margin-top:96px;border-top:1px solid var(--line);font-size:.9rem}
+.ticket-band+#site-footer,main:has(.ticket-band)+#site-footer{margin-top:0;border-top:0}
+.ft{max-width:var(--w);margin:0 auto;padding:40px 24px 56px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.ft img{height:16px;margin-bottom:12px}
+.ft ul{list-style:none;margin:0;padding:0}
+.ft p{margin:0;color:var(--sub)}
+@media (max-width:700px){.ft{grid-template-columns:1fr}}
